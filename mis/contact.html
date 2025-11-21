@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Sweet AI Creations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🎂 Sweet AI Creations</h1>
+                <span>Where Imagination Meets Indulgence</span>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="custom-order.html">Custom Orders</a></li>
+                <li><a href="blog.html">Gallery & Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="height: 350px; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1200') center/cover;">
+        <div class="hero-content">
+            <h2 style="font-size: 3rem;">Get in Touch</h2>
+            <p style="font-size: 1.2rem;">We'd Love to Hear From You!</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section>
+        <div class="container">
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="text-align: left; margin-bottom: 2rem; font-size: 2rem;">Send Us a Message</h2>
+                    <form id="contactForm" style="background: var(--light-color); padding: 2rem; border-radius: 15px;">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="order">New Order</option>
+                                <option value="custom">Custom Cake Consultation</option>
+                                <option value="delivery">Delivery Question</option>
+                                <option value="dietary">Dietary Requirements</option>
+                                <option value="pricing">Pricing Information</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your inquiry, event details, or any questions you have..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label style="display: flex; align-items: center; cursor: pointer;">
+                                <input type="checkbox" style="width: auto; margin-right: 0.5rem;" required>
+                                I agree to the <a href="#" style="color: var(--accent-color); margin: 0 0.3rem;">Privacy Policy</a> and <a href="#" style="color: var(--accent-color); margin: 0 0.3rem;">Terms of Service</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+
+                        <div id="formResponse" style="margin-top: 1rem; padding: 1rem; border-radius: 10px; display: none;"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3 style="font-size: 2rem; margin-bottom: 2rem;">Contact Information</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4 style="color: var(--dark-color); margin-bottom: 0.3rem;">Visit Our Bakery</h4>
+                            <p>123 Baker Street<br>Sweet City, SC 12345<br>United States</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div>
+                            <h4 style="color: var(--dark-color); margin-bottom: 0.3rem;">Email Us</h4>
+                            <p>orders@sweetaicreations.com<br>
+                            info@sweetaicreations.com<br>
+                            custom@sweetaicreations.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div>
+                            <h4 style="color: var(--dark-color); margin-bottom: 0.3rem;">Call Us</h4>
+                            <p>Orders: (555) CAKE-NOW<br>
+                            General: (555) 123-4567<br>
+                            Custom Design: (555) 987-6543</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">🕐</div>
+                        <div>
+                            <h4 style="color: var(--dark-color); margin-bottom: 0.3rem;">Business Hours</h4>
+                            <p><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM<br>
+                            <strong>Saturday:</strong> 10:00 AM - 4:00 PM<br>
+                            <strong>Sunday:</strong> Closed<br>
+                            <em style="font-size: 0.9rem; color: #999;">Custom orders by appointment</em></p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding: 1.5rem; background: white; border-radius: 10px;">
+                        <h4 style="color: var(--accent-color); margin-bottom: 1rem;">Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-icon" title="Facebook">📘</a>
+                            <a href="#" class="social-icon" title="Instagram">📷</a>
+                            <a href="#" class="social-icon" title="Pinterest">📌</a>
+                            <a href="#" class="social-icon" title="Twitter">🐦</a>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">See our latest creations and customer photos on social media!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery & Pickup Information -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <h2>Delivery & Pickup Information</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto;">
+                <div class="specialty-card">
+                    <div style="padding: 2rem;">
+                        <div style="font-size: 3rem; text-align: center; margin-bottom: 1rem;">🚚</div>
+                        <h3 style="text-align: center; color: var(--accent-color);">Delivery Service</h3>
+                        <p style="line-height: 1.8; color: #555;">
+                            We offer professional delivery within a 25-mile radius of our bakery. Our delivery team ensures your cake arrives safely and on time. Delivery fees start at $15 and vary based on distance and cake size.
+                        </p>
+                        <ul style="margin-top: 1rem; color: #555; line-height: 1.8;">
+                            <li>✓ Temperature-controlled transport</li>
+                            <li>✓ White-glove setup available</li>
+                            <li>✓ Scheduled delivery windows</li>
+                            <li>✓ Contact-free delivery option</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="specialty-card">
+                    <div style="padding: 2rem;">
+                        <div style="font-size: 3rem; text-align: center; margin-bottom: 1rem;">🏪</div>
+                        <h3 style="text-align: center; color: var(--accent-color);">Pickup Options</h3>
+                        <p style="line-height: 1.8; color: #555;">
+                            Prefer to pick up your order? Visit our bakery during business hours. We recommend scheduling your pickup time when placing your order to ensure your cake is ready when you arrive.
+                        </p>
+                        <ul style="margin-top: 1rem; color: #555; line-height: 1.8;">
+                            <li>✓ Free pickup service</li>
+                            <li>✓ Convenient parking available</li>
+                            <li>✓ Secure packaging for transport</li>
+                            <li>✓ Handling instructions provided</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div style="max-width: 800px; margin: 3rem auto; background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                <h3 style="color: var(--accent-color); margin-bottom: 1rem; text-align: center;">Delivery Zones</h3>
+                <p style="text-align: center; color: #555; margin-bottom: 1.5rem;">We proudly serve the following areas:</p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; text-align: center;">
+                    <div>
+                        <strong style="color: var(--dark-color);">Zone 1 (0-10 miles)</strong>
+                        <p style="color: #666; font-size: 0.9rem;">$15 delivery fee</p>
+                    </div>
+                    <div>
+                        <strong style="color: var(--dark-color);">Zone 2 (11-18 miles)</strong>
+                        <p style="color: #666; font-size: 0.9rem;">$25 delivery fee</p>
+                    </div>
+                    <div>
+                        <strong style="color: var(--dark-color);">Zone 3 (19-25 miles)</strong>
+                        <p style="color: #666; font-size: 0.9rem;">$35 delivery fee</p>
+                    </div>
+                </div>
+                <p style="margin-top: 1.5rem; text-align: center; color: #999; font-size: 0.9rem;">
+                    <em>Beyond 25 miles? Contact us for special arrangement options and pricing.</em>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section>
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="specialty-card" style="margin-bottom: 1.5rem;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--accent-color); margin-bottom: 0.8rem;">How far in advance should I place my order?</h3>
+                        <p style="color: #555; line-height: 1.8;">For custom cakes, we recommend ordering at least 2-3 weeks in advance, especially for weddings and large events. Standard cakes can often be ordered with 3-5 days notice, subject to availability.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card" style="margin-bottom: 1.5rem;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--accent-color); margin-bottom: 0.8rem;">Do you offer vegan and gluten-free options?</h3>
+                        <p style="color: #555; line-height: 1.8;">Absolutely! We have dedicated recipes and prep areas for vegan, gluten-free, dairy-free, and nut-free cakes. Our dietary specialist ensures delicious results without compromising taste or quality.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card" style="margin-bottom: 1.5rem;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--accent-color); margin-bottom: 0.8rem;">Can I schedule a cake tasting?</h3>
+                        <p style="color: #555; line-height: 1.8;">Yes! We offer cake tastings by appointment for custom orders over $200. Contact us to schedule your personalized tasting session where you can sample flavors and discuss design options.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card" style="margin-bottom: 1.5rem;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--accent-color); margin-bottom: 0.8rem;">What is your cancellation policy?</h3>
+                        <p style="color: #555; line-height: 1.8;">Cancellations made 7+ days before delivery receive a full refund minus a $25 processing fee. Cancellations within 3-7 days forfeit the deposit. Orders canceled within 72 hours are non-refundable as ingredients have been purchased.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card" style="margin-bottom: 1.5rem;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--accent-color); margin-bottom: 0.8rem;">How does the AI design tool work?</h3>
+                        <p style="color: #555; line-height: 1.8;">Our AI tool helps visualize your ideas by analyzing uploaded images, occasion details, and preferences to suggest design elements, color schemes, and layouts. A human designer then refines these suggestions into your perfect custom cake.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: var(--accent-color); margin-bottom: 0.8rem;">Do you ship cakes nationwide?</h3>
+                        <p style="color: #555; line-height: 1.8;">Currently, we only offer local delivery and pickup. However, we're working on shipping options for cupcakes and certain smaller items. Contact us to inquire about special arrangements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Chatbot Quick Help -->
+    <section style="background: linear-gradient(135deg, #f5f0ff, var(--light-color));">
+        <div class="container">
+            <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+                <div style="font-size: 4rem; margin-bottom: 1rem;">🤖</div>
+                <h2>Need Quick Answers?</h2>
+                <p style="font-size: 1.1rem; color: #555; margin-bottom: 2rem;">Our AI assistant is available 24/7 to answer common questions about our products, delivery areas, dietary options, and more. Click the chat button in the bottom-right corner!</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <button onclick="toggleChatbot(); askChatbot('What are your delivery areas?')" class="btn">Ask About Delivery</button>
+                    <button onclick="toggleChatbot(); askChatbot('Do you offer vegan cakes?')" class="btn">Ask About Vegan Options</button>
+                    <button onclick="toggleChatbot(); askChatbot('How do I place a custom order?')" class="btn">Ask About Custom Orders</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet AI Creations</h3>
+                    <p>Crafting unforgettable cakes with passion, precision, and a touch of AI innovation since 2023.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">📌</a>
+                        <a href="#" class="social-icon">🐦</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="custom-order.html">Custom Orders</a></li>
+                        <li><a href="blog.html">Gallery & Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="products.html#wedding">Wedding Cakes</a></li>
+                        <li><a href="products.html#birthday">Birthday Cakes</a></li>
+                        <li><a href="products.html#cupcakes">Cupcakes</a></li>
+                        <li><a href="products.html#seasonal">Seasonal Specials</a></li>
+                        <li><a href="products.html#dietary">Dietary Options</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📧 orders@sweetaicreations.com</li>
+                        <li>📱 (555) CAKE-NOW</li>
+                        <li>📍 123 Baker Street, Sweet City, SC 12345</li>
+                        <li>🕐 Mon-Fri: 9am-6pm</li>
+                        <li>🕐 Sat: 10am-4pm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sweet AI Creations. All rights reserved. | <a href="#" style="color: var(--primary-color);">Privacy Policy</a> | <a href="#" style="color: var(--primary-color);">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container">
+        <button class="chatbot-button" onclick="toggleChatbot()">💬</button>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                Sweet AI Assistant 🤖
+            </div>
+            <div class="chatbot-messages" id="chatMessages">
+                <div style="padding: 1rem; background: var(--light-color); border-radius: 10px; margin-bottom: 1rem;">
+                    <p><strong>AI Assistant:</strong> Hi! I'm here to help you with any questions about our cakes, delivery, dietary options, or custom orders. How can I assist you today?</p>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatInput" placeholder="Type your question..." onkeypress="if(event.key==='Enter') sendMessage()">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

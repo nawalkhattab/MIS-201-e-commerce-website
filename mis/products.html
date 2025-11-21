@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Sweet AI Creations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🎂 Sweet AI Creations</h1>
+                <span>Where Imagination Meets Indulgence</span>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="custom-order.html">Custom Orders</a></li>
+                <li><a href="blog.html">Gallery & Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="height: 350px; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=1200') center/cover;">
+        <div class="hero-content">
+            <h2 style="font-size: 3rem;">Our Collections</h2>
+            <p style="font-size: 1.2rem;">Handcrafted Masterpieces for Every Occasion</p>
+        </div>
+    </section>
+
+    <!-- Product Categories Filter -->
+    <section style="background: var(--light-color); padding: 2rem 0;">
+        <div class="container">
+            <div class="product-categories">
+                <button class="category-filter active" onclick="filterProducts('all')">All Products</button>
+                <button class="category-filter" onclick="filterProducts('wedding')">Wedding Cakes</button>
+                <button class="category-filter" onclick="filterProducts('birthday')">Birthday Cakes</button>
+                <button class="category-filter" onclick="filterProducts('cupcakes')">Cupcakes</button>
+                <button class="category-filter" onclick="filterProducts('seasonal')">Seasonal Specials</button>
+                <button class="category-filter" onclick="filterProducts('custom')">Custom Designs</button>
+                <button class="category-filter" onclick="filterProducts('dietary')">Dietary Options</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding Cakes Section -->
+    <section id="wedding">
+        <div class="container">
+            <h2>Wedding Cakes</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: #666;">Elegant, multi-tiered masterpieces designed to be the centerpiece of your special day. Each wedding cake is a work of art tailored to your unique vision.</p>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="wedding">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=400" alt="Classic White Wedding Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Classic Elegance</h3>
+                        <p class="description">Three-tier white fondant cake with delicate sugar roses, pearl detailing, and cascading floral arrangements. A timeless choice for traditional weddings.</p>
+                        <div class="product-options">
+                            <label>Flavor Options:</label>
+                            <select>
+                                <option>Vanilla Bean & Raspberry</option>
+                                <option>Chocolate Truffle</option>
+                                <option>Red Velvet Cream Cheese</option>
+                                <option>Lemon Elderflower</option>
+                            </select>
+                        </div>
+                        <div class="product-options">
+                            <label>Servings:</label>
+                            <select>
+                                <option>50-75 guests - $450</option>
+                                <option>75-100 guests - $600</option>
+                                <option>100-150 guests - $850</option>
+                            </select>
+                        </div>
+                        <p class="product-price">Starting at $450</p>
+                        <button class="btn" style="width: 100%; margin-bottom: 0.5rem;">Add to Cart</button>
+                        <a href="custom-order.html" class="btn btn-secondary" style="width: 100%; display: inline-block; text-align: center; background: white; color: var(--accent-color); border: 2px solid var(--accent-color);">Request Custom Quote</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="wedding">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=400" alt="Modern Geometric Wedding Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Modern Geometry</h3>
+                        <p class="description">Contemporary four-tier design featuring geometric patterns, metallic gold accents, and minimalist marble fondant. Perfect for modern, chic weddings.</p>
+                        <div class="product-options">
+                            <label>Flavor Options:</label>
+                            <select>
+                                <option>Champagne & Strawberry</option>
+                                <option>Salted Caramel</option>
+                                <option>Earl Grey & Honey</option>
+                                <option>Pistachio Rose</option>
+                            </select>
+                        </div>
+                        <div class="product-options">
+                            <label>Servings:</label>
+                            <select>
+                                <option>75-100 guests - $650</option>
+                                <option>100-150 guests - $900</option>
+                                <option>150-200 guests - $1200</option>
+                            </select>
+                        </div>
+                        <p class="product-price">Starting at $650</p>
+                        <button class="btn" style="width: 100%; margin-bottom: 0.5rem;">Add to Cart</button>
+                        <a href="custom-order.html" class="btn btn-secondary" style="width: 100%; display: inline-block; text-align: center; background: white; color: var(--accent-color); border: 2px solid var(--accent-color);">Request Custom Quote</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="wedding">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400" alt="Rustic Wedding Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Rustic Romance</h3>
+                        <p class="description">Semi-naked buttercream cake adorned with fresh berries, seasonal flowers, and natural greenery. Ideal for barn weddings and outdoor celebrations.</p>
+                        <div class="product-options">
+                            <label>Flavor Options:</label>
+                            <select>
+                                <option>Vanilla Lavender</option>
+                                <option>Carrot Cake</option>
+                                <option>Honey Almond</option>
+                                <option>Mixed Berry</option>
+                            </select>
+                        </div>
+                        <div class="product-options">
+                            <label>Servings:</label>
+                            <select>
+                                <option>50-75 guests - $380</option>
+                                <option>75-100 guests - $520</option>
+                                <option>100-150 guests - $750</option>
+                            </select>
+                        </div>
+                        <p class="product-price">Starting at $380</p>
+                        <button class="btn" style="width: 100%; margin-bottom: 0.5rem;">Add to Cart</button>
+                        <a href="custom-order.html" class="btn btn-secondary" style="width: 100%; display: inline-block; text-align: center; background: white; color: var(--accent-color); border: 2px solid var(--accent-color);">Request Custom Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Cakes Section -->
+    <section id="birthday" style="background: var(--light-color);">
+        <div class="container">
+            <h2>Birthday Cakes</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: #666;">Fun, vibrant, and personalized cakes for birthdays of all ages. From whimsical children's themes to sophisticated adult celebrations.</p>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="birthday">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1588195538326-c5b1e5b93c34?w=400" alt="Unicorn Birthday Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Magical Unicorn</h3>
+                        <p class="description">Enchanting rainbow layers with vanilla buttercream, topped with a handcrafted fondant unicorn, edible flowers, and gold horn. Perfect for magical celebrations!</p>
+                        <div class="product-options">
+                            <label>Size Options:</label>
+                            <select>
+                                <option>6" (8-12 servings) - $65</option>
+                                <option>8" (15-20 servings) - $85</option>
+                                <option>10" (25-30 servings) - $115</option>
+                            </select>
+                        </div>
+                        <div class="product-options">
+                            <label>Customization:</label>
+                            <select>
+                                <option>Add personalized message (+$5)</option>
+                                <option>Extra decorations (+$15)</option>
+                                <option>Photo print topper (+$20)</option>
+                            </select>
+                        </div>
+                        <p class="product-price">Starting at $65</p>
+                        <button class="btn" style="width: 100%;">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="birthday">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=400" alt="Chocolate Ganache Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Decadent Chocolate</h3>
+                        <p class="description">Rich chocolate layers with silky ganache frosting, chocolate shavings, and fresh berries. A chocolate lover's dream come true for any birthday celebration.</p>
+                        <div class="product-options">
+                            <label>Size Options:</label>
+                            <select>
+                                <option>6" (8-12 servings) - $70</option>
+                                <option>8" (15-20 servings) - $90</option>
+                                <option>10" (25-30 servings) - $125</option>
+                            </select>
+                        </div>
+                        <div class="product-options">
+                            <label>Frosting Color:</label>
+                            <select>
+                                <option>Classic Dark Chocolate</option>
+                                <option>Milk Chocolate</option>
+                                <option>White Chocolate</option>
+                                <option>Custom Color</option>
+                            </select>
+                        </div>
+                        <p class="product-price">Starting at $70</p>
+                        <button class="btn" style="width: 100%;">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="birthday">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1562440499-64c9a111f713?w=400" alt="Number Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Custom Number Cake</h3>
+                        <p class="description">Trendy number-shaped cake covered in fresh cream, seasonal fruits, macarons, and meringues. Available in any number for milestone birthdays!</p>
+                        <div class="product-options">
+                            <label>Number Selection:</label>
+                            <select>
+                                <option>Single digit (0-9) - $95</option>
+                                <option>Two digits (10-99) - $175</option>
+                            </select>
+                        </div>
+                        <div class="product-options">
+                            <label>Flavor:</label>
+                            <select>
+                                <option>Vanilla Chantilly</option>
+                                <option>Chocolate Cream</option>
+                                <option>Strawberry</option>
+                                <option>Lemon Cream</option>
+                            </select>
+                        </div>
+                        <p class="product-price">Starting at $95</p>
+                        <button class="btn" style="width: 100%;">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="birthday">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?w=400" alt="Elegant Adult Birthday">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Sophisticated Adult</h3>
+                        <p class="description">Elegant two-tier design with buttercream florals, drip decoration, and premium finish. Perfect for milestone adult birthdays (30th, 40th, 50th, etc.).</p>
+                        <div class="product-options">
+                            <label>Flavor Options:</label>
+                            <select>
+                                <option>Red Velvet</option>
+                                <option>Espresso Chocolate</option>
+                                <option>Champagne Vanilla</option>
+                                <option>Salted Caramel</option>
+                            </select>
+                        </div>
+                        <div class="product-options">
+                            <label>Size:</label>
+                            <select>
+                                <option>20-25 servings - $135</option>
+                                <option>30-40 servings - $185</option>
+                            </select>
+                        </div>
+                        <p class="product-price">Starting at $135</p>
+                        <button class="btn" style="width: 100%;">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cupcakes Section -->
+    <section id="cupcakes">
+        <div class="container">
+            <h2>Gourmet Cupcakes</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: #666;">Perfect for parties, corporate events, or a personal treat. Available by the dozen or half-dozen with creative flavors and beautiful decorations.</p>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="cupcakes">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1519869325930-281384150729?w=400" alt="Classic Vanilla Cupcakes">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Classic Vanilla</h3>
+                        <p class="description">Moist vanilla cupcakes with Madagascar vanilla buttercream, topped with sprinkles and edible decorations. A timeless favorite!</p>
+                        <p class="product-price">$3.50 each</p>
+                        <p style="color: #666; font-size: 0.9rem; margin-bottom: 1rem;">Minimum order: 6 cupcakes</p>
+                        <button class="btn" style="width: 100%;">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cupcakes">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=400" alt="Chocolate Cupcakes">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Double Chocolate</h3>
+                        <p class="description">Rich chocolate cupcakes with dark chocolate ganache frosting and chocolate shavings. Pure chocolate indulgence!</p>
+                        <p class="product-price">$3.75 each</p>
+                        <p style="color: #666; font-size: 0.9rem; margin-bottom: 1rem;">Minimum order: 6 cupcakes</p>
+                        <button class="btn" style="width: 100%;">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cupcakes">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=400" alt="Red Velvet Cupcakes">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Red Velvet</h3>
+                        <p class="description">Classic red velvet with tangy cream cheese frosting. Elegant and delicious for any occasion!</p>
+                        <p class="product-price">$3.75 each</p>
+                        <p style="color: #666; font-size: 0.9rem; margin-bottom: 1rem;">Minimum order: 6 cupcakes</p>
+                        <button class="btn" style="width: 100%;">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cupcakes">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?w=400" alt="Specialty Cupcakes">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Specialty Flavors</h3>
+                        <p class="description">Rotating flavors: Lemon Lavender, Salted Caramel, Cookies & Cream, Strawberry Champagne, and more! Ask about current selections.</p>
+                        <p class="product-price">$4.00 each</p>
+                        <p style="color: #666; font-size: 0.9rem; margin-bottom: 1rem;">Minimum order: 6 cupcakes</p>
+                        <button class="btn" style="width: 100%;">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal & Dietary Options -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <h2 id="seasonal">Seasonal Specials & Dietary Options</h2>
+            <div class="products-grid">
+                <div class="product-card" data-category="seasonal">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400" alt="Pumpkin Spice Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>🍂 Fall Pumpkin Spice</h3>
+                        <p class="description">Seasonal favorite! Spiced pumpkin cake layers with cream cheese frosting, topped with candied pecans and cinnamon.</p>
+                        <p style="color: var(--accent-color); font-weight: 600;">Available: September - November</p>
+                        <p class="product-price">$75 - $145</p>
+                        <button class="btn" style="width: 100%;">Pre-Order</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="dietary">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?w=400" alt="Vegan Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>🌱 Vegan Delight</h3>
+                        <p class="description">100% plant-based chocolate or vanilla cake with vegan buttercream. So delicious, you won't believe it's vegan!</p>
+                        <p style="color: var(--accent-color); font-weight: 600;">Dairy-Free • Egg-Free</p>
+                        <p class="product-price">Starting at $70</p>
+                        <button class="btn" style="width: 100%;">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="dietary">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1578775887804-699de7086ff9?w=400" alt="Gluten-Free Cake">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>🌾 Gluten-Free Options</h3>
+                        <p class="description">Made with premium almond and rice flour. Available in vanilla, chocolate, and lemon flavors with dedicated prep area.</p>
+                        <p style="color: var(--accent-color); font-weight: 600;">Celiac-Safe • Gluten-Free Certified</p>
+                        <p class="product-price">Starting at $75</p>
+                        <button class="btn" style="width: 100%;">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="custom">
+                    <div class="product-images">
+                        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=400" alt="Custom AI Design">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>🤖 AI Custom Design</h3>
+                        <p class="description">Use our AI design tool to bring your unique vision to life! Upload inspiration, select preferences, and let our team create your dream cake.</p>
+                        <p style="color: var(--accent-color); font-weight: 600;">Fully Customizable</p>
+                        <p class="product-price">Quote Required</p>
+                        <a href="custom-order.html" class="btn" style="width: 100%; display: inline-block; text-align: center;">Start Designing</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section style="background: linear-gradient(135deg, var(--primary-color), var(--accent-color)); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">Don't See What You're Looking For?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">We specialize in custom designs! Let us create the perfect cake for your unique celebration.</p>
+            <a href="custom-order.html" class="btn" style="background: white; color: var(--accent-color);">Create Custom Cake</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet AI Creations</h3>
+                    <p>Crafting unforgettable cakes with passion, precision, and a touch of AI innovation since 2023.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">📌</a>
+                        <a href="#" class="social-icon">🐦</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="custom-order.html">Custom Orders</a></li>
+                        <li><a href="blog.html">Gallery & Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="products.html#wedding">Wedding Cakes</a></li>
+                        <li><a href="products.html#birthday">Birthday Cakes</a></li>
+                        <li><a href="products.html#cupcakes">Cupcakes</a></li>
+                        <li><a href="products.html#seasonal">Seasonal Specials</a></li>
+                        <li><a href="products.html#dietary">Dietary Options</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📧 orders@sweetaicreations.com</li>
+                        <li>📱 (555) CAKE-NOW</li>
+                        <li>📍 123 Baker Street, Sweet City, SC 12345</li>
+                        <li>🕐 Mon-Fri: 9am-6pm</li>
+                        <li>🕐 Sat: 10am-4pm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sweet AI Creations. All rights reserved. | <a href="#" style="color: var(--primary-color);">Privacy Policy</a> | <a href="#" style="color: var(--primary-color);">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

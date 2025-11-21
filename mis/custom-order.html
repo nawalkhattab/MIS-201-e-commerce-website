@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Order - Sweet AI Creations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>🎂 Sweet AI Creations</h1>
+                <span>Where Imagination Meets Indulgence</span>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="custom-order.html">Custom Orders</a></li>
+                <li><a href="blog.html">Gallery & Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="height: 350px; background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=1200') center/cover;">
+        <div class="hero-content">
+            <h2 style="font-size: 3rem;">Create Your Dream Cake</h2>
+            <p style="font-size: 1.2rem;">Let AI and Our Artisans Bring Your Vision to Life</p>
+        </div>
+    </section>
+
+    <!-- Custom Order Process -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+                <h2>How It Works</h2>
+                <p style="color: #666; font-size: 1.1rem; line-height: 1.8;">Follow our simple step-by-step process to create your perfect custom cake. Our AI-assisted design tool helps visualize your ideas, while our skilled bakers bring them to life with artisan craftsmanship.</p>
+            </div>
+
+            <div class="order-steps">
+                <!-- Step 1: Event Details -->
+                <div class="step" id="step1">
+                    <h3><span class="step-number">1</span>Event Details</h3>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="occasionType">Occasion Type *</label>
+                                <select id="occasionType" required>
+                                    <option value="">Select your occasion</option>
+                                    <option value="wedding">Wedding</option>
+                                    <option value="birthday">Birthday Party</option>
+                                    <option value="anniversary">Anniversary</option>
+                                    <option value="graduation">Graduation</option>
+                                    <option value="baby-shower">Baby Shower</option>
+                                    <option value="bridal-shower">Bridal Shower</option>
+                                    <option value="corporate">Corporate Event</option>
+                                    <option value="engagement">Engagement Party</option>
+                                    <option value="retirement">Retirement</option>
+                                    <option value="other">Other Celebration</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="eventDate">Event/Delivery Date *</label>
+                                <input type="date" id="eventDate" required>
+                                <p style="font-size: 0.9rem; color: #999; margin-top: 0.5rem;">Orders require minimum 2-3 weeks notice</p>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guestCount">Number of Servings Needed *</label>
+                                <select id="guestCount" required onchange="updatePriceEstimate()">
+                                    <option value="">Select serving size</option>
+                                    <option value="8-12">8-12 servings</option>
+                                    <option value="15-25">15-25 servings</option>
+                                    <option value="30-50">30-50 servings</option>
+                                    <option value="50-75">50-75 servings</option>
+                                    <option value="75-100">75-100 servings</option>
+                                    <option value="100-150">100-150 servings</option>
+                                    <option value="150+">150+ servings</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="deliveryMethod">Delivery or Pickup? *</label>
+                                <select id="deliveryMethod" required>
+                                    <option value="">Choose delivery method</option>
+                                    <option value="delivery">Delivery (fees apply)</option>
+                                    <option value="pickup">Pickup from bakery</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Flavor & Filling -->
+                <div class="step" id="step2">
+                    <h3><span class="step-number">2</span>Flavors & Fillings</h3>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="form-group">
+                            <label for="cakeFlavor">Cake Flavor *</label>
+                            <select id="cakeFlavor" required onchange="updatePriceEstimate()">
+                                <option value="">Select cake flavor</option>
+                                <optgroup label="Classic Flavors">
+                                    <option value="vanilla">Vanilla Bean</option>
+                                    <option value="chocolate">Rich Chocolate</option>
+                                    <option value="red-velvet">Red Velvet</option>
+                                    <option value="marble">Marble (Vanilla & Chocolate)</option>
+                                </optgroup>
+                                <optgroup label="Fruit Flavors">
+                                    <option value="lemon">Lemon</option>
+                                    <option value="strawberry">Strawberry</option>
+                                    <option value="raspberry">Raspberry</option>
+                                    <option value="orange">Orange Citrus</option>
+                                </optgroup>
+                                <optgroup label="Specialty Flavors (+$15)">
+                                    <option value="champagne">Champagne</option>
+                                    <option value="earl-grey">Earl Grey Tea</option>
+                                    <option value="pistachio">Pistachio</option>
+                                    <option value="lavender">Lavender Honey</option>
+                                    <option value="salted-caramel">Salted Caramel</option>
+                                    <option value="espresso">Espresso</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="filling">Filling Selection *</label>
+                            <select id="filling" required>
+                                <option value="">Select filling</option>
+                                <option value="buttercream">Classic Buttercream</option>
+                                <option value="cream-cheese">Cream Cheese Frosting</option>
+                                <option value="ganache">Chocolate Ganache</option>
+                                <option value="raspberry-jam">Raspberry Jam</option>
+                                <option value="lemon-curd">Lemon Curd</option>
+                                <option value="caramel">Salted Caramel</option>
+                                <option value="bavarian">Bavarian Cream</option>
+                                <option value="mousse">Chocolate Mousse</option>
+                                <option value="fruit-compote">Fresh Fruit Compote</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Do you need multiple tiers with different flavors?</label>
+                            <label style="display: flex; align-items: center; cursor: pointer;">
+                                <input type="checkbox" id="multipleFlavors" style="width: auto; margin-right: 0.5rem;" onchange="toggleMultipleFlavors()">
+                                Yes, I want different flavors for each tier
+                            </label>
+                            <div id="multipleFlavorsSection" style="display: none; margin-top: 1rem; padding: 1rem; background: var(--light-color); border-radius: 10px;">
+                                <p style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">Please describe your flavor preferences for each tier in the special instructions section below.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Design & Style -->
+                <div class="step" id="step3">
+                    <h3><span class="step-number">3</span>Design & Style Preferences</h3>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cakeStyle">Overall Style *</label>
+                                <select id="cakeStyle" required>
+                                    <option value="">Select style</option>
+                                    <option value="elegant">Elegant & Formal</option>
+                                    <option value="modern">Modern & Minimalist</option>
+                                    <option value="rustic">Rustic & Natural</option>
+                                    <option value="whimsical">Whimsical & Fun</option>
+                                    <option value="vintage">Vintage & Classic</option>
+                                    <option value="luxury">Luxury & Glamorous</option>
+                                    <option value="themed">Themed/Character</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="colorScheme">Color Scheme *</label>
+                                <input type="text" id="colorScheme" placeholder="e.g., Blush pink and gold, Navy and white..." required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="decorationPrefs">Decoration Preferences</label>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; margin-top: 0.5rem;">
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="fresh-flowers" style="width: auto; margin-right: 0.5rem;">
+                                    Fresh Flowers
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="sugar-flowers" style="width: auto; margin-right: 0.5rem;">
+                                    Sugar Flowers
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="gold-accents" style="width: auto; margin-right: 0.5rem;">
+                                    Gold/Metallic Accents
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="drip-effect" style="width: auto; margin-right: 0.5rem;">
+                                    Drip Effect
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="fondant" style="width: auto; margin-right: 0.5rem;">
+                                    Fondant Covering
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="buttercream-flowers" style="width: auto; margin-right: 0.5rem;">
+                                    Buttercream Flowers
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="geometric" style="width: auto; margin-right: 0.5rem;">
+                                    Geometric Patterns
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="pearls" style="width: auto; margin-right: 0.5rem;">
+                                    Pearls/Beading
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cakeMessage">Personalized Message (optional)</label>
+                            <input type="text" id="cakeMessage" placeholder="e.g., Happy Birthday Sarah!, Congratulations...">
+                            <p style="font-size: 0.9rem; color: #999; margin-top: 0.5rem;">Maximum 30 characters</p>
+                        </div>
+
+                        <!-- Design Inspiration Upload -->
+                        <div class="form-group">
+                            <label>Upload Design Inspiration (optional)</label>
+                            <div class="file-upload" id="fileUploadZone">
+                                <p style="font-size: 1.1rem; margin-bottom: 0.5rem;">📸 Drag & Drop Images Here</p>
+                                <p style="color: #666; font-size: 0.9rem; margin-bottom: 1rem;">or click to browse</p>
+                                <input type="file" id="designImages" multiple accept="image/*" style="display: none;">
+                                <button type="button" class="btn" onclick="document.getElementById('designImages').click()">Choose Files</button>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 1rem;">Upload photos of cakes you like, color palettes, or design elements</p>
+                            </div>
+                            <div id="uploadedFiles" style="margin-top: 1rem;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: AI Design Suggestions -->
+                <div class="ai-design-generator">
+                    <h3 style="text-align: center; color: var(--accent-color); margin-bottom: 1rem;">🤖 AI Design Assistant</h3>
+                    <p style="text-align: center; color: #666; margin-bottom: 2rem;">Based on your selections, our AI suggests these design elements:</p>
+                    
+                    <div class="ai-suggestions" id="aiSuggestions">
+                        <div class="suggestion-card">
+                            <strong style="color: var(--accent-color);">Color Palette</strong>
+                            <p style="font-size: 0.9rem; margin-top: 0.5rem;">Click "Generate" to see AI color suggestions based on your occasion</p>
+                        </div>
+                        <div class="suggestion-card">
+                            <strong style="color: var(--accent-color);">Style Elements</strong>
+                            <p style="font-size: 0.9rem; margin-top: 0.5rem;">AI will suggest complementary design elements</p>
+                        </div>
+                        <div class="suggestion-card">
+                            <strong style="color: var(--accent-color);">Tier Layout</strong>
+                            <p style="font-size: 0.9rem; margin-top: 0.5rem;">Optimal tier configuration for your guest count</p>
+                        </div>
+                        <div class="suggestion-card">
+                            <strong style="color: var(--accent-color);">Topper Ideas</strong>
+                            <p style="font-size: 0.9rem; margin-top: 0.5rem;">Personalized topper recommendations</p>
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="btn" onclick="generateAIDesign()" style="width: 100%; margin-top: 1.5rem;">Generate AI Design Suggestions</button>
+                </div>
+
+                <!-- Step 5: Dietary Requirements -->
+                <div class="step" id="step5">
+                    <h3><span class="step-number">4</span>Dietary Requirements & Allergies</h3>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="form-group">
+                            <label>Special Dietary Needs</label>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; margin-top: 0.5rem;">
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="vegan" style="width: auto; margin-right: 0.5rem;" onchange="updatePriceEstimate()">
+                                    Vegan (+$20)
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="gluten-free" style="width: auto; margin-right: 0.5rem;" onchange="updatePriceEstimate()">
+                                    Gluten-Free (+$25)
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="dairy-free" style="width: auto; margin-right: 0.5rem;" onchange="updatePriceEstimate()">
+                                    Dairy-Free (+$15)
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="nut-free" style="width: auto; margin-right: 0.5rem;">
+                                    Nut-Free (no charge)
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="sugar-free" style="width: auto; margin-right: 0.5rem;" onchange="updatePriceEstimate()">
+                                    Sugar-Free (+$20)
+                                </label>
+                                <label style="display: flex; align-items: center; cursor: pointer;">
+                                    <input type="checkbox" value="none" style="width: auto; margin-right: 0.5rem;">
+                                    None
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="allergyInfo">Allergy Information</label>
+                            <textarea id="allergyInfo" placeholder="Please list any specific allergies or ingredients to avoid..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: Additional Details -->
+                <div class="step" id="step6">
+                    <h3><span class="step-number">5</span>Special Instructions & Contact</h3>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="form-group">
+                            <label for="specialInstructions">Special Instructions or Additional Details</label>
+                            <textarea id="specialInstructions" placeholder="Tell us anything else we should know about your vision, delivery instructions, setup requirements, etc..."></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customerName">Your Full Name *</label>
+                                <input type="text" id="customerName" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="customerEmail">Email Address *</label>
+                                <input type="email" id="customerEmail" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customerPhone">Phone Number *</label>
+                                <input type="tel" id="customerPhone" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferredContact">Preferred Contact Method *</label>
+                                <select id="preferredContact" required>
+                                    <option value="">Select preference</option>
+                                    <option value="email">Email</option>
+                                    <option value="phone">Phone Call</option>
+                                    <option value="text">Text Message</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Budget Range (optional)</label>
+                            <select id="budget">
+                                <option value="">Select your budget</option>
+                                <option value="50-100">$50 - $100</option>
+                                <option value="100-200">$100 - $200</option>
+                                <option value="200-400">$200 - $400</option>
+                                <option value="400-600">$400 - $600</option>
+                                <option value="600+">$600+</option>
+                            </select>
+                            <p style="font-size: 0.9rem; color: #999; margin-top: 0.5rem;">This helps us provide accurate recommendations</p>
+                        </div>
+
+                        <!-- Price Estimate -->
+                        <div style="background: linear-gradient(135deg, var(--light-color), #fff); padding: 2rem; border-radius: 15px; margin-top: 2rem; border: 2px solid var(--secondary-color);">
+                            <h4 style="color: var(--accent-color); margin-bottom: 1rem; text-align: center;">Estimated Price Range</h4>
+                            <p id="priceEstimate" style="font-size: 2rem; font-weight: bold; text-align: center; color: var(--primary-color);">$XX - $XX</p>
+                            <p style="text-align: center; color: #666; font-size: 0.9rem; margin-top: 1rem;">Final quote will be provided within 24-48 hours based on your specific design requirements</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button type="submit" class="btn" style="padding: 1.2rem 3rem; font-size: 1.2rem;" onclick="submitCustomOrder()">Submit Custom Order Request</button>
+                    <p style="margin-top: 1rem; color: #666;">You'll receive a personalized quote within 24-48 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Custom -->
+    <section style="background: var(--light-color);">
+        <div class="container">
+            <h2>Why Choose a Custom Cake?</h2>
+            <div class="specialties-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                <div class="specialty-card">
+                    <div style="padding: 2rem; text-align: center;">
+                        <div style="font-size: 3.5rem; margin-bottom: 1rem;">🎨</div>
+                        <h3>Truly Unique</h3>
+                        <p>Your cake will be one-of-a-kind, designed specifically for your celebration and preferences.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card">
+                    <div style="padding: 2rem; text-align: center;">
+                        <div style="font-size: 3.5rem; margin-bottom: 1rem;">🤖</div>
+                        <h3>AI-Assisted Design</h3>
+                        <p>Our AI tools help visualize your ideas and suggest complementary design elements you might love.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card">
+                    <div style="padding: 2rem; text-align: center;">
+                        <div style="font-size: 3.5rem; margin-bottom: 1rem;">👨‍🍳</div>
+                        <h3>Expert Craftsmanship</h3>
+                        <p>Skilled bakers and decorators bring AI suggestions to life with artisan techniques and premium ingredients.</p>
+                    </div>
+                </div>
+
+                <div class="specialty-card">
+                    <div style="padding: 2rem; text-align: center;">
+                        <div style="font-size: 3.5rem; margin-bottom: 1rem;">💬</div>
+                        <h3>Personal Consultation</h3>
+                        <p>Work directly with our design team to refine every detail until it's perfect.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet AI Creations</h3>
+                    <p>Crafting unforgettable cakes with passion, precision, and a touch of AI innovation since 2023.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">📌</a>
+                        <a href="#" class="social-icon">🐦</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Our Products</a></li>
+                        <li><a href="custom-order.html">Custom Orders</a></li>
+                        <li><a href="blog.html">Gallery & Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="products.html#wedding">Wedding Cakes</a></li>
+                        <li><a href="products.html#birthday">Birthday Cakes</a></li>
+                        <li><a href="products.html#cupcakes">Cupcakes</a></li>
+                        <li><a href="products.html#seasonal">Seasonal Specials</a></li>
+                        <li><a href="products.html#dietary">Dietary Options</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📧 orders@sweetaicreations.com</li>
+                        <li>📱 (555) CAKE-NOW</li>
+                        <li>📍 123 Baker Street, Sweet City, SC 12345</li>
+                        <li>🕐 Mon-Fri: 9am-6pm</li>
+                        <li>🕐 Sat: 10am-4pm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sweet AI Creations. All rights reserved. | <a href="#" style="color: var(--primary-color);">Privacy Policy</a> | <a href="#" style="color: var(--primary-color);">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
